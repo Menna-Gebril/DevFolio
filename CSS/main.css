@@ -1,0 +1,412 @@
+/* Start Global Style */
+
+.global-title {
+  position: relative;
+}
+
+.global-title::after {
+  position: absolute;
+  top: 110%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #0078ff;
+  width: 45px;
+  height: 5px;
+  content: "";
+}
+
+.global-title h3 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.global-title p {
+  color: #4e4e4e;
+}
+
+/* End Global Style */
+
+/* start nav style */
+.navbar-nav .nav-link {
+  color: #fff !important;
+  position: relative;
+}
+
+.navbar-nav .nav-link::before {
+  position: absolute;
+  top: 100%;
+  transform: translateY(-100%);
+  left: 8px;
+  background-color: #fff;
+  content: "";
+  width: 0;
+  height: 2px;
+  transition: width 0.4s;
+}
+
+.navbar-nav .nav-link:hover::before,
+.navbar-nav .nav-link.active::before {
+  width: 70%;
+}
+
+/* end nav style  */
+
+/* start header style */
+#home {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../Images/hero-bg.jpg");
+  background-attachment: fixed;
+  min-height: 100vh;
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+}
+
+#home .title #typed-output {
+  font-size: 2.5rem;
+}
+
+.typed-cursor {
+  font-size: 40px;
+}
+/* end header style */
+
+/*start about section   */
+#about {
+  background-color: #f5f5f5;
+}
+#about .about-details .inner p {
+  color: #4e4e4e;
+}
+
+#about .about-details .inner span {
+  font-size: 1.0938rem;
+  font-weight: 600;
+}
+
+#about .about-details .inner .skills .skill-title {
+  font-size: 1.0938rem;
+  font-weight: 600;
+  padding-top: 30px;
+  color: #000;
+}
+
+.progress,
+.progress-stacked {
+  background-color: #cde1f8;
+}
+
+#about .inner h5 {
+  font-size: 2rem;
+  font-weight: 500;
+  position: relative;
+  margin-bottom: 25px;
+}
+
+#about .inner h5::after {
+  content: "";
+  width: 100px;
+  height: 3px;
+  background-color: #0078ff;
+  position: absolute;
+  top: 130%;
+  transform: translateY(-100%);
+  left: 0;
+}
+
+/* end about section  */
+/* start services style */
+#services {
+  background-color: #f5f5f5;
+}
+
+#services .items .inner {
+  border-radius: 15px;
+}
+
+#services .items .inner .icon span {
+  width: 80px;
+  height: 80px;
+  padding: 3.125rem;
+  border-radius: 50%;
+  border: 10px solid #0078ff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.5s;
+}
+
+#services .items .inner:hover .icon span {
+  background-color: #0078ff;
+  color: #fff;
+  border: 10px solid #cde1f8;
+}
+
+#services .items .inner .icon span i {
+  font-size: 2.5rem;
+}
+
+#services .items .inner .content h2 {
+  font-size: 1.4rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  padding-block: 0.75rem;
+}
+
+#services .items .inner .content p {
+  color: #4e4e4e;
+}
+
+/* end services style */
+/* start count style */
+.count {
+  background-color: #f5f5f5;
+  background-image: linear-gradient(#206fc9ce, #206fc9ce),
+    url("../Images/counters-bg.jpg");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  color: #fff;
+}
+.count .count-items .inner .icon span {
+  width: 80px;
+  height: 80px;
+  padding: 15px;
+  border-radius: 50%;
+  border: 10px solid #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.count .count-items .inner .icon span i {
+  font-size: 2rem;
+}
+
+.count .count-items .inner .count-cap p {
+  font-size: 2rem;
+}
+/* end count style */
+
+/* start work style*/
+
+#work {
+  background-color: #f5f5f5;
+}
+
+#work .items .inner .card,
+#work .items .inner .card .photo {
+  overflow: hidden;
+}
+
+#work .items .inner .card .photo img {
+  transition: all 1s;
+}
+
+#work .items .inner .card:hover img {
+  transform: scale(1.25);
+}
+
+#work .items .inner .card .card-body h2 {
+  padding-top: 0.9375rem;
+  margin-bottom: 0;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+#work .items .inner .card .card-body .sub-title span {
+  font-size: 0.8rem;
+}
+#work .items .inner .card .card-body .sub-title span {
+  color: #4e4e4e;
+}
+
+#work .items .inner .card .card-body .sub-title .title {
+  color: #1a86ff;
+}
+
+#work .items .inner .card .card-body .sub-title .icon i {
+  font-size: 2.5rem;
+  color: #0078ff;
+}
+/* end work style*/
+
+/* start slider style */
+.slider {
+  background-color: #f5f5f5;
+  background-image: linear-gradient(#206fc9ce, #206fc9ce),
+    url("../Images/overlay-bg.jpg");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 500px;
+  color: #fff;
+}
+
+.slider .carousel-inner .carousel-item img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.slider .carousel-inner .carousel-item img.man-4 {
+  width: 100px;
+  height: 150px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+.slider .carousel-inner .carousel-item .cap span {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.slider .carousel-inner .cap p {
+  font-size: 1.25rem;
+  font-weight: 300;
+  padding-top: 20px;
+}
+
+.slider .carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.carousel-indicators .active {
+  background-color: #fff !important;
+}
+/* end slider style */
+
+/* start blog style */
+#blog {
+  background-color: #f5f5f5;
+}
+
+#blog .items .inner .card .card-body .blog-title a {
+  font-size: 1.3rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: #000;
+  transition: color 1s;
+}
+#blog .items .inner .card .card-body .blog-title a:hover {
+  color: #0078ff;
+}
+#blog .items .inner .card .card-body p {
+  color: #4e4e4e;
+}
+
+#blog .items .inner .card .card-footer .name img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+}
+
+#blog .items .inner .card .card-footer .name span {
+  transition: all 1s;
+}
+#blog .items .inner .card .card-footer .name span:hover {
+  color: #0078ff;
+  cursor: pointer;
+}
+
+#blog .items .inner .card .card-footer .icon {
+  color: #4e4e4e;
+}
+/* end blog style */
+/* start contact style */
+#contact {
+  background-image: linear-gradient(#206fc9ce, #206fc9ce),
+    url("../Images/overlay-bg.jpg");
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+#contact .contact-content .inner .title h5 {
+  font-size: 2rem;
+  font-weight: 500;
+  position: relative;
+}
+#contact .contact-content .inner .title h5::after {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  width: 100px;
+  height: 4px;
+  background-color: #0078ff;
+  content: "";
+}
+#contact .contact-content .inner .button-click button {
+  transition: all 1s;
+  border: none;
+}
+
+#contact .contact-content .inner .button-click button:hover {
+  background-color: #3393ff;
+  box-shadow: 0 0 0 5px #cde1f8;
+}
+
+#contact .contact-content .inner .details ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+#contact .contact-content .inner .details ul li {
+  color: #4e4e4e;
+}
+#contact .contact-content .inner .details ul i {
+  margin-right: 0.9375rem;
+  padding-bottom: 0.9375rem;
+  color: #0078ff;
+}
+#contact .contact-content .inner .icons {
+  display: flex;
+  align-items: center;
+}
+#contact .contact-content .inner .icons span {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 4px solid #0078ff;
+  border-radius: 50%;
+  margin: 0 5px;
+  transition: all 1s;
+  cursor: pointer;
+}
+
+#contact .contact-content .inner .icons span:hover {
+  background-color: #0078ff;
+  color: #fff;
+  border: 4px solid #cde1f8;
+}
+#contact .contact-content .inner .icons i {
+  font-size: 1.2rem;
+}
+/* end contact style  */
+/* start footer style */
+footer {
+  background-color: #0062d3;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2) inset;
+}
+/* end footer style */
+
+@media (max-width: 991.98px) {
+  .navbar-nav .nav-link::before {
+    left: 0;
+  }
+
+  .navbar-nav .nav-link:hover::before,
+  .navbar-nav .nav-link.active::before {
+    width: 12% !important;
+  }
+}
